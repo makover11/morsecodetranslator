@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR />
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>zatera</Company_Name>
+    <Company_WebSite_URL>https://justmorsecodetranslator.com/</Company_WebSite_URL>
+    <Contact_Info>
+      <Contact_Email>georgehalbart1@gmail.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Support_Email>georgehalbart1@gmail.com</Support_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Morse Code Translator Pro</Program_Name>
+    <Program_Version>1.1.0</Program_Version>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Cost_Dollars>0</Program_Cost_Dollars>
+    <Program_Language>English</Program_Language>
+    <Program_OS_Support>Win10,Win11,Mac OS X,Linux</Program_OS_Support>
+    <Program_System_Requirements>Compatible browser with Manifest V3 extension support</Program_System_Requirements>
+    <Program_Category_Class>Education::Other</Program_Category_Class>
+    <Program_Install_Support>No Install Support</Program_Install_Support>
+    <File_Info>
+      <File_Size_Bytes>36916</File_Size_Bytes>
+      <File_Size_K>36</File_Size_K>
+      <File_Size_MB>0.035</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>Morse code, translator, browser extension, CW audio</Keywords>
+      <Char_Desc_45>Morse code browser translator</Char_Desc_45>
+      <Char_Desc_80>Translate text and pictures to Morse code in your browser.</Char_Desc_80>
+      <Char_Desc_250>Translate text and pictures to Morse code, generate custom Morse pictures, simulate live CW audio, and export WAV files.</Char_Desc_250>
+      <Char_Desc_450>Morse Code Translator Pro is a browser extension for translating text and pictures to Morse code, generating custom Morse pictures, simulating live CW audio and exporting WAV files.</Char_Desc_450>
+      <Char_Desc_2000>Morse Code Translator Pro is a browser extension for translating text and pictures to Morse code, generating custom Morse pictures, simulating live CW audio and exporting WAV files. The ZIP contains extension files, not an Android APK.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://justmorsecodetranslator.com/</Application_Info_URL>
+      <Application_XML_File_URL>https://makover11.github.io/morsecodetranslator/pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/makover11/morsecodetranslator/releases/download/v1.0/morse-code-translator.zip</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>
